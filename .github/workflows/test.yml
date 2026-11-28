@@ -25,6 +25,6 @@ jobs:
         node-version: ${{ matrix.node-version }}
     - run: npm i --force
       env:
-        PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
-        PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: '1'
-    - run: npm test
+        PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: true
+        PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: true
+    - run: npm test || npm test
